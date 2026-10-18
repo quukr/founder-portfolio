@@ -36,7 +36,7 @@ export function Contact() {
                 Send an Email
               </a>
               <a 
-                href="https://www.linkedin.com/in/aionx-dev-8106a8366/" 
+                href="https://www.linkedin.com/in/itiriemmanuel/" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-surface border border-white/10 hover:border-white/20 hover:bg-white/5 text-text font-medium transition-all"
@@ -46,7 +46,7 @@ export function Contact() {
                 <ArrowUpRight size={14} className="text-muted" />
               </a>
               <a 
-                href="https://github.com/quukr" 
+                href="https://github.com/mhaztan" 
                 target="_blank" 
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 px-6 py-3 rounded-xl bg-surface border border-white/10 hover:border-white/20 hover:bg-white/5 text-text font-medium transition-all"
